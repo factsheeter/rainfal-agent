@@ -1,0 +1,18 @@
+@echo off
+echo.
+echo   Rainfall Data Agent
+echo   Domakonda ^& Bibipet Mandals
+echo ============================================
+echo.
+echo Installing dependencies...
+pip install flask openpyxl
+
+if not exist data mkdir data
+
+echo.
+echo Ready! Starting at http://localhost:5050
+echo Open this URL in your browser.
+echo Press Ctrl+C to stop.
+echo.
+python app.py
+pause
